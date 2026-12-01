@@ -1,0 +1,9 @@
+(version 1)
+
+(rule "MIPI kamera link (J4-U1) skew"
+  (condition "A.inDiffPair('S_MIPI_*')")
+  (constraint skew (max 0.1mm)))
+
+(rule "MIPI FFC link (U1-J3) skew"
+  (condition "A.inDiffPair('MIPI_*')")
+  (constraint skew (max 0.1mm)))

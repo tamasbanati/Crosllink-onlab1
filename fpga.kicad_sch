@@ -1265,33 +1265,30 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -17.78 54.102 0)
+			(property "Reference" "U1"
+				(at 0 58.42 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Value" "LIFCL-40-7SG72C"
-				(at -17.78 -71.12 0)
+				(at 0 55.88 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LIFCL-40-7SG72C:QFN50P1000X1000X90-73N"
-				(at 0 0 0)
+			(property "Footprint" "Package_DFN_QFN:QFN-72-1EP_10x10mm_P0.5mm_EP6x6mm"
+				(at -0.254 60.706 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1871,6 +1868,39 @@
 						(size 1.27 1.27)
 					)
 					(justify bottom)
+				)
+			)
+			(property "KLC_S3.3" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "KLC_S5.1" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "IMAX" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 				)
 			)
 			(symbol "LIFCL-40-7SG72C_0_0"
@@ -3181,7 +3211,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at 22.86 -66.04 180)
 					(length 5.08)
 					(name "EXP"
@@ -8045,6 +8075,84 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/12feeffa-3299-4317-b7fd-24b000bc31bd"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 132.08 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "381e5bc3-c64d-48a8-8ad5-dade1233b550")
+		(property "Reference" "#PWR0138"
+			(at 132.08 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 132.08 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47105820-7504-4496-9c16-7067855f0d65")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/12feeffa-3299-4317-b7fd-24b000bc31bd"
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
