@@ -5591,7 +5591,7 @@
 	)
 	(global_label "S_MIPI_1_N"
 		(shape input)
-		(at 132.08 85.09 0)
+		(at 132.08 90.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5601,7 +5601,7 @@
 		)
 		(uuid "1481a7de-5ade-4e26-adda-23da7c5780b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.6809 85.09 0)
+			(at 144.6809 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5639,7 +5639,7 @@
 	)
 	(global_label "S_MIPI_2_P"
 		(shape input)
-		(at 132.08 87.63 0)
+		(at 132.08 97.79 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5649,7 +5649,7 @@
 		)
 		(uuid "19a0bb4b-9da3-4a54-800a-3a21f126f8c8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.6204 87.63 0)
+			(at 144.6204 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6047,7 +6047,7 @@
 	)
 	(global_label "S_MIPI_C_N"
 		(shape input)
-		(at 132.08 100.33 0)
+		(at 132.08 85.09 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6057,7 +6057,7 @@
 		)
 		(uuid "5d02f0ed-abb6-4f63-a7f7-5d505d02f058")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.7414 100.33 0)
+			(at 144.7414 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6263,7 +6263,7 @@
 	)
 	(global_label "S_MIPI_2_N"
 		(shape input)
-		(at 132.08 90.17 0)
+		(at 132.08 100.33 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6273,7 +6273,7 @@
 		)
 		(uuid "9379cfc0-5708-41c0-847d-ee9baf0d860f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.6809 90.17 0)
+			(at 144.6809 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6431,7 +6431,7 @@
 	)
 	(global_label "S_MIPI_C_P"
 		(shape input)
-		(at 132.08 97.79 0)
+		(at 132.08 82.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6441,7 +6441,7 @@
 		)
 		(uuid "ba53fa3b-6798-4c72-bfbf-1f484ed7272f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.6809 97.79 0)
+			(at 144.6809 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6455,7 +6455,7 @@
 	)
 	(global_label "S_MIPI_1_P"
 		(shape input)
-		(at 132.08 82.55 0)
+		(at 132.08 87.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6465,7 +6465,7 @@
 		)
 		(uuid "c6260522-9394-4809-afa9-e89937f7ad31")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.6204 82.55 0)
+			(at 144.6204 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
