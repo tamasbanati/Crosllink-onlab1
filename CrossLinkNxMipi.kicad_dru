@@ -7,3 +7,15 @@
 (rule "MIPI FFC link (U1-J3) skew"
   (condition "A.inDiffPair('MIPI_*')")
   (constraint skew (max 0.1mm)))
+
+(rule "Power vekony az U1 padjainal"
+  (condition "A.hasNetclass('Power') && A.intersectsCourtyard('U1')")
+  (constraint track_width (min 0.2mm) (opt 0.25mm)))
+
+(rule "Power fo vezetekek"
+  (condition "A.NetName == '+VDC' || A.NetName == '+3.3V'")
+  (constraint track_width (min 0.8mm) (opt 1.0mm)))
+
+(rule "Viak tomoren a zonakhoz"
+  (condition "A.Type == 'Via' && B.Type == 'Zone'")
+  (constraint zone_connection solid))

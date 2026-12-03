@@ -8005,7 +8005,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3V3"
 			(at 90.17 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9000,7 +9000,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3V3"
 			(at 39.37 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -3821,16 +3821,6 @@
 		)
 		(uuid "a54ae497-62dd-4901-97e4-d622bcfa6b28")
 	)
-	(text "Jó a footprint???"
-		(exclude_from_sim no)
-		(at 83.82 67.564 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "ae53e989-db47-432a-94a0-4840bc346d99")
-	)
 	(text "evalboardos memória"
 		(exclude_from_sim no)
 		(at 237.49 62.992 0)

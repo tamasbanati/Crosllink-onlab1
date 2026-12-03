@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -575,15 +575,15 @@
         "tuning_profile": "MIPI_100R"
       },
       {
-        "clearance": 0.25,
+        "clearance": 0.2,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
-        "via_diameter": 0.8,
-        "via_drill": 0.4
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       },
       {
         "name": "RMII_50",
@@ -607,6 +607,18 @@
       {
         "netclass": "MIPI_100",
         "pattern": "MIPI_*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VCC*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VDC"
       }
     ]
   },
@@ -1247,7 +1259,7 @@
         "uuid": "46caf482-0a1b-4450-9187-1eda40630f22"
       }
     ],
-    "used_designators": "R19-20,R23-50,J1-8,L2,T1,#PWR1-5,#PWR27-48,#PWR50,#PWR53-58,#PWR61-170,C14-115,FB1-7,JP1-16,U2,U5-14,Q1-8,Y1,P1,D3-6,SW1-5,TR1-2",
+    "used_designators": "R19-20,R23-50,J1-8,L2,T1,#PWR1-5,#PWR27-48,#PWR50,#PWR53-58,#PWR61-172,C14-115,FB1-7,JP1-16,U2,U5-16,Q1-8,Y1,P1,D3-6,SW1-5,TR1-2",
     "variants": []
   },
   "sheets": [
