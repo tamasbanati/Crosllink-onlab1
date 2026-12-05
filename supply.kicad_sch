@@ -881,6 +881,268 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_3_Open"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Open"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 3-pole, open"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
+				(at 0 -17.78 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
+				(at 0 -20.32 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Open_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Linear:AMS1117-3.3"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1491,6 +1753,198 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Regulator_Switching:TLV62569DBV"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -5.08 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TLV62569DBV"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 1.27 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv62569.pdf"
+				(at -6.35 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 2A, SOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Step-Down Buck DC-DC Regulator Adjustable"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TLV62569DBV_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TLV62569DBV_1_1"
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -2024,6 +2478,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "0.6V*(1+R1/R2) = Vout"
+		(exclude_from_sim no)
+		(at 97.282 119.888 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1157f2d5-7e10-4c93-8200-4bea1d48937d")
+	)
 	(text "TODO: átnézni a checklistet\nha az egész final"
 		(exclude_from_sim no)
 		(at 140.462 27.432 0)
@@ -2033,6 +2497,16 @@
 			)
 		)
 		(uuid "2e0a2b85-296a-445e-b36c-cd94220c79eb")
+	)
+	(text "120k -> 1.1v\n100k -> 1.2v"
+		(exclude_from_sim no)
+		(at 91.948 124.714 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3e9955de-26b3-4114-80f1-4360a0a86755")
 	)
 	(text "CrossLink-NX Family\n59.o"
 		(exclude_from_sim no)
@@ -2059,18 +2533,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "018a9613-464a-47e7-b9b2-3b101f3b7b88")
-	)
-	(junction
-		(at 92.71 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "032810a5-771b-408c-987b-e1ee33966079")
-	)
-	(junction
-		(at 113.03 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "033b42d1-6426-4227-a4e7-e314a2b7cb75")
 	)
 	(junction
 		(at 173.99 55.88)
@@ -2115,7 +2577,7 @@
 		(uuid "0d6fc0b2-10b7-44f3-9a88-c96ad29d0349")
 	)
 	(junction
-		(at 64.77 55.88)
+		(at 90.17 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "165e45e3-5730-4734-b927-3cfb5b5dea21")
@@ -2169,12 +2631,6 @@
 		(uuid "23240a9f-4abc-4cec-b45c-bef75be1118e")
 	)
 	(junction
-		(at 86.36 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "267320c9-c892-4b2e-8eaa-9690f1fc15cf")
-	)
-	(junction
 		(at 185.42 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2197,12 +2653,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33b05ba5-65f2-403a-9c4e-1f7b773f19f3")
-	)
-	(junction
-		(at 30.48 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "34b6daf7-4d82-4822-8cf3-21501aaadb2c")
 	)
 	(junction
 		(at 156.21 138.43)
@@ -2277,13 +2727,19 @@
 		(uuid "4ebb3e90-8b7b-46a8-99c6-4389def62278")
 	)
 	(junction
+		(at 74.93 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51e07812-a6a5-43cb-8bd2-1db9eab944a5")
+	)
+	(junction
 		(at 27.94 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "54b762d8-7a6b-414f-8e7c-441672db3348")
 	)
 	(junction
-		(at 58.42 55.88)
+		(at 83.82 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5631f382-2691-4ab0-b725-d9d1fe6f7393")
@@ -2295,13 +2751,7 @@
 		(uuid "585e8e66-71f0-4eef-b4e8-fe806fc6e143")
 	)
 	(junction
-		(at 33.02 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5a91152b-73bc-4ea5-adae-165b48b9a206")
-	)
-	(junction
-		(at 58.42 91.44)
+		(at 59.69 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b36e517-3ded-40a6-b4ef-e0ea4974544c")
@@ -2325,7 +2775,7 @@
 		(uuid "63f17aee-0edf-44e0-957a-2cbf9295f7fe")
 	)
 	(junction
-		(at 31.75 91.44)
+		(at 33.02 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "652ffb13-a0af-47c7-bd3d-fd23b2ac0ef6")
@@ -2341,12 +2791,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6739d19a-c7a3-41aa-8d5c-6d7c3fcd3c20")
-	)
-	(junction
-		(at 86.36 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "685e1aaa-e91c-4fa3-94b4-25527ff0eeb1")
 	)
 	(junction
 		(at 182.88 82.55)
@@ -2409,13 +2853,7 @@
 		(uuid "92bccfdf-7a6b-46d7-b26d-91c870d9edea")
 	)
 	(junction
-		(at 113.03 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "95539881-5e0d-44c9-9be8-1ca375edb890")
-	)
-	(junction
-		(at 85.09 55.88)
+		(at 110.49 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "958a4f76-9295-43fd-9926-62f2a3daadeb")
@@ -2425,12 +2863,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9f076488-453f-47ef-9a6d-f3b24fdcc458")
-	)
-	(junction
-		(at 59.69 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a9906a37-826a-44f8-b613-9da0220a8703")
 	)
 	(junction
 		(at 96.52 170.18)
@@ -2463,10 +2895,10 @@
 		(uuid "b45b94a0-9ba5-48a5-8adc-e63717e8a602")
 	)
 	(junction
-		(at 92.71 90.17)
+		(at 77.47 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b7fc96db-13ca-4baa-8b77-cd4db5f04c6b")
+		(uuid "bbd48d3a-2911-4fb2-891b-8efa5fc0586d")
 	)
 	(junction
 		(at 203.2 100.33)
@@ -2487,16 +2919,16 @@
 		(uuid "c3f89791-dac6-411e-9e21-9839e764bba4")
 	)
 	(junction
-		(at 39.37 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c8e79722-66db-4820-b12a-53a98815738b")
-	)
-	(junction
-		(at 38.1 91.44)
+		(at 39.37 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce012f94-a3c7-48b6-a9f4-4781a2d90794")
+	)
+	(junction
+		(at 67.31 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4440b0a-1275-4a6b-a3eb-2be840d61c81")
 	)
 	(junction
 		(at 203.2 107.95)
@@ -2511,6 +2943,18 @@
 		(uuid "d9862364-da85-4861-b3a5-e930ed278eaf")
 	)
 	(junction
+		(at 77.47 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9cc27e0-38b9-49af-a100-b78f4ba85631")
+	)
+	(junction
+		(at 30.48 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc7d2dc7-cd06-47c7-943d-5f1cf20c8c01")
+	)
+	(junction
 		(at 271.78 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2521,6 +2965,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e3cb7bbc-b4bd-4b95-b171-da01615e213a")
+	)
+	(junction
+		(at 34.29 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e46ff73d-cada-4297-9ce6-0157dd702026")
 	)
 	(junction
 		(at 167.64 105.41)
@@ -2565,23 +3015,11 @@
 		(uuid "ff82d89e-45b4-410b-bffa-50f533967662")
 	)
 	(no_connect
-		(at 107.95 92.71)
-		(uuid "67b1ef39-119f-44f4-847e-7dad95b369aa")
-	)
-	(no_connect
-		(at 80.01 58.42)
+		(at 105.41 58.42)
 		(uuid "76598b0c-badd-4df2-817e-e9a50c8798f1")
 	)
 	(no_connect
-		(at 107.95 124.46)
-		(uuid "7822e847-39a1-4c98-98ff-53ca8e26be09")
-	)
-	(no_connect
-		(at 54.61 123.19)
-		(uuid "bf499ec0-187e-4dc9-96a6-640997f54363")
-	)
-	(no_connect
-		(at 53.34 93.98)
+		(at 54.61 59.69)
 		(uuid "d1eb2fec-a4f5-4e22-9cf3-63c8fb227ef4")
 	)
 	(no_connect
@@ -2627,6 +3065,26 @@
 			(type default)
 		)
 		(uuid "0288641a-24b1-445e-957d-9e4686743456")
+	)
+	(wire
+		(pts
+			(xy 82.55 170.18) (xy 82.55 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "029012a6-010a-4fd3-9b77-e7f11b542eb5")
+	)
+	(wire
+		(pts
+			(xy 34.29 115.57) (xy 41.91 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "051630cc-196a-4c68-887e-946b3871a4b2")
 	)
 	(wire
 		(pts
@@ -2680,6 +3138,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 113.03) (xy 30.48 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1185a821-1d7e-4e1b-847d-efac2729e950")
+	)
+	(wire
+		(pts
 			(xy 254 110.49) (xy 264.16 110.49)
 		)
 		(stroke
@@ -2710,17 +3178,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 120.65) (xy 59.69 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "161ad7ed-6e59-43e0-934c-8a0cbb2a0fd9")
-	)
-	(wire
-		(pts
-			(xy 38.1 93.98) (xy 38.1 91.44)
+			(xy 39.37 59.69) (xy 39.37 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2757,16 +3215,6 @@
 			(type default)
 		)
 		(uuid "208b1845-c14e-440d-93fd-b62ea4da3e22")
-	)
-	(wire
-		(pts
-			(xy 39.37 123.19) (xy 39.37 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "219e2564-8186-4791-a110-bf6f4a22864c")
 	)
 	(wire
 		(pts
@@ -2810,6 +3258,26 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 129.54) (xy 74.93 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fd38696-2ffe-42ca-9b35-69447bdc09d0")
+	)
+	(wire
+		(pts
+			(xy 80.01 120.65) (xy 77.47 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3040afac-d604-41c1-a676-de861b496509")
+	)
+	(wire
+		(pts
 			(xy 233.68 30.48) (xy 246.38 30.48)
 		)
 		(stroke
@@ -2820,7 +3288,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 55.88) (xy 64.77 55.88)
+			(xy 83.82 55.88) (xy 90.17 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2860,6 +3328,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 138.43) (xy 85.09 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43646acf-2db0-48ad-8b6e-1ae9690db8a5")
+	)
+	(wire
+		(pts
 			(xy 246.38 22.86) (xy 259.08 22.86)
 		)
 		(stroke
@@ -2880,7 +3358,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 91.44) (xy 58.42 91.44)
+			(xy 54.61 57.15) (xy 59.69 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2890,23 +3368,23 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 161.29) (xy 30.48 163.83)
+			(xy 72.39 115.57) (xy 72.39 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4904a8e3-a71f-4623-b017-21514720169e")
+		(uuid "498fb819-09b4-487b-a01b-87230cff1b19")
 	)
 	(wire
 		(pts
-			(xy 107.95 90.17) (xy 113.03 90.17)
+			(xy 67.31 113.03) (xy 64.77 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4f0bf0db-2da5-4c2b-bf27-f25974693527")
+		(uuid "4f5a1943-a1bc-40ba-832e-5a5f4b4f3fee")
 	)
 	(wire
 		(pts
@@ -2960,13 +3438,23 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 172.72) (xy 76.2 172.72)
+			(xy 83.82 170.18) (xy 82.55 170.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5e1052c8-014c-41d3-8230-de5f6574f6cb")
+	)
+	(wire
+		(pts
+			(xy 74.93 139.7) (xy 74.93 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f38e72f-d42b-45dc-b271-0e0031a533e3")
 	)
 	(wire
 		(pts
@@ -3020,23 +3508,13 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 121.92) (xy 92.71 121.92)
+			(xy 30.48 113.03) (xy 34.29 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d5791cc-22ac-411b-bcab-a2ed75bf9ec0")
-	)
-	(wire
-		(pts
-			(xy 90.17 170.18) (xy 90.17 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "703e7687-39a1-42f7-90c8-e0240e5396a6")
+		(uuid "6fceb333-3312-4f84-b150-07436a3fc859")
 	)
 	(wire
 		(pts
@@ -3050,6 +3528,26 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 115.57) (xy 72.39 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76af22fb-fdba-4cdc-b88e-e12622cb019a")
+	)
+	(wire
+		(pts
+			(xy 34.29 113.03) (xy 41.91 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "799790ae-ec78-4f9d-8c8e-da8b53b18298")
+	)
+	(wire
+		(pts
 			(xy 71.12 177.8) (xy 96.52 177.8)
 		)
 		(stroke
@@ -3060,16 +3558,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 90.17) (xy 92.71 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b819623-230c-4afd-9d02-f3d01de68ac4")
-	)
-	(wire
-		(pts
 			(xy 213.36 99.06) (xy 213.36 100.33)
 		)
 		(stroke
@@ -3077,6 +3565,16 @@
 			(type default)
 		)
 		(uuid "7b8a541f-b552-4f69-9e59-a239f2149f67")
+	)
+	(wire
+		(pts
+			(xy 80.01 125.73) (xy 80.01 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b938da5-73ae-42fa-958e-3e3f3c64b597")
 	)
 	(wire
 		(pts
@@ -3110,7 +3608,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 91.44) (xy 38.1 91.44)
+			(xy 33.02 57.15) (xy 39.37 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3127,6 +3625,16 @@
 			(type default)
 		)
 		(uuid "87031102-b817-4746-b521-4fafa2f912bb")
+	)
+	(wire
+		(pts
+			(xy 30.48 161.29) (xy 30.48 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "874fdd60-3041-4b80-941e-285502e924a4")
 	)
 	(wire
 		(pts
@@ -3147,16 +3655,6 @@
 			(type default)
 		)
 		(uuid "8dffe451-086a-417a-a639-be9d38274c93")
-	)
-	(wire
-		(pts
-			(xy 107.95 121.92) (xy 113.03 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f8d689f-417b-4f3c-9d45-5c248b1d175f")
 	)
 	(wire
 		(pts
@@ -3200,26 +3698,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 163.83) (xy 30.48 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d0aaf0a-5140-4e0f-afff-f4e845fe0f3d")
-	)
-	(wire
-		(pts
-			(xy 33.02 120.65) (xy 39.37 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3702c32-1b7f-4bda-bba2-807a2e8de2df")
-	)
-	(wire
-		(pts
 			(xy 259.08 22.86) (xy 271.78 22.86)
 		)
 		(stroke
@@ -3240,7 +3718,17 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 55.88) (xy 85.09 55.88)
+			(xy 85.09 129.54) (xy 85.09 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3f8d0d6-07f8-429a-94fc-313ae3c924e1")
+	)
+	(wire
+		(pts
+			(xy 105.41 55.88) (xy 110.49 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3267,6 +3755,16 @@
 			(type default)
 		)
 		(uuid "a7c764f7-649d-424b-b72c-781ed77c80fb")
+	)
+	(wire
+		(pts
+			(xy 82.55 172.72) (xy 76.2 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a965503c-6dd7-4321-bead-bed28fefe2a6")
 	)
 	(wire
 		(pts
@@ -3330,6 +3828,26 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 120.65) (xy 77.47 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba556744-c311-467e-b297-3c2c93b90ca1")
+	)
+	(wire
+		(pts
+			(xy 34.29 113.03) (xy 34.29 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbe8c1d5-0ef6-41e9-be57-d1771a528899")
+	)
+	(wire
+		(pts
 			(xy 167.64 105.41) (xy 180.34 105.41)
 		)
 		(stroke
@@ -3347,6 +3865,16 @@
 			(type default)
 		)
 		(uuid "bf80131e-60f0-43cc-9cd4-ad5f055ebb69")
+	)
+	(wire
+		(pts
+			(xy 67.31 113.03) (xy 67.31 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfecd718-ebbc-49ce-bd2d-b42829f4f644")
 	)
 	(wire
 		(pts
@@ -3380,16 +3908,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 124.46) (xy 92.71 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfb20e0f-5607-45c9-8357-3e27b7829407")
-	)
-	(wire
-		(pts
 			(xy 199.39 55.88) (xy 212.09 55.88)
 		)
 		(stroke
@@ -3420,16 +3938,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 92.71) (xy 92.71 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d35a07de-f67f-48d0-af67-034eb24d4522")
-	)
-	(wire
-		(pts
 			(xy 259.08 30.48) (xy 271.78 30.48)
 		)
 		(stroke
@@ -3440,7 +3948,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 58.42) (xy 64.77 55.88)
+			(xy 90.17 58.42) (xy 90.17 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3490,7 +3998,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 170.18) (xy 96.52 170.18)
+			(xy 91.44 170.18) (xy 96.52 170.18)
 		)
 		(stroke
 			(width 0)
@@ -3520,6 +4028,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 113.03) (xy 67.31 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5243239-57ff-4e80-9e70-4e07ccf4fe70")
+	)
+	(wire
+		(pts
 			(xy 194.31 74.93) (xy 208.28 74.93)
 		)
 		(stroke
@@ -3529,86 +4047,8 @@
 		(uuid "fa5eef48-35b2-4930-af8c-78faa557110d")
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 86.36 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "002516be-c4e3-449b-afb1-e60fe4a19de5")
-		(property "Reference" "#PWR074"
-			(at 86.36 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 86.36 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 86.36 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b966efc7-4294-421a-9eb5-fa12bb704beb")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR074")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 45.72 101.6 0)
+		(at 46.99 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3619,7 +4059,7 @@
 		(fields_autoplaced yes)
 		(uuid "039e8c2a-350b-4846-9e44-ffab297f0726")
 		(property "Reference" "#PWR0139"
-			(at 45.72 107.95 0)
+			(at 46.99 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3630,7 +4070,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 106.68 0)
+			(at 46.99 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3640,7 +4080,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 101.6 0)
+			(at 46.99 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3651,7 +4091,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 101.6 0)
+			(at 46.99 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3662,7 +4102,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 101.6 0)
+			(at 46.99 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3838,95 +4278,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "C39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:LDK130-12_SOT23_SOT353")
-		(at 100.33 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0b51df15-fa43-4390-9202-7a858da06803")
-		(property "Reference" "U14"
-			(at 100.33 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LDK130M11R"
-			(at 100.33 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 100.33 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/29/10/f7/87/2f/66/47/f4/DM00076097.pdf/files/DM00076097.pdf/jcr:content/translations/en.DM00076097.pdf"
-			(at 100.33 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "300mA low dropout linear regulator, low quiescent current very, low noise, shutdown pin, 1.2V fixed positive output, SOT-23-5/SOT-353-5/SC-70-5"
-			(at 100.33 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "15c590c2-0c64-496e-9e4f-a405e9330871")
-		)
-		(pin "3"
-			(uuid "5b2612c3-b44a-451d-9751-baa6a2d1a916")
-		)
-		(pin "2"
-			(uuid "ab8ec70e-256b-40ce-9376-cefc462fce62")
-		)
-		(pin "1"
-			(uuid "76da00cb-8862-44d1-9fb9-fa45cdc9423f")
-		)
-		(pin "5"
-			(uuid "39afdfd0-2091-4249-bcfd-139c1b6686e2")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -4754,7 +5105,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 63.5 0)
+		(at 83.82 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4765,7 +5116,7 @@
 		(fields_autoplaced yes)
 		(uuid "14983817-7800-4f83-82c5-cde888c3754e")
 		(property "Reference" "#PWR0115"
-			(at 58.42 69.85 0)
+			(at 83.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4776,7 +5127,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 68.58 0)
+			(at 83.82 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4786,7 +5137,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 63.5 0)
+			(at 83.82 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4797,7 +5148,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 63.5 0)
+			(at 83.82 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4808,7 +5159,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 63.5 0)
+			(at 83.82 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5150,7 +5501,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 86.36 125.73 0)
+		(at 30.48 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5158,10 +5509,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "17a453b8-ec1f-4d3a-ba3c-afd1353d4ae9")
-		(property "Reference" "C53"
-			(at 90.17 124.4599 0)
+		(uuid "184b501f-5fe6-47d9-b3f0-473387b75228")
+		(property "Reference" "C37"
+			(at 23.114 115.062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5171,8 +5521,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
-			(at 90.17 126.9999 0)
+		(property "Value" "4.7u"
+			(at 23.622 117.348 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5183,7 +5533,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 87.3252 129.54 0)
+			(at 31.4452 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5194,7 +5544,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 125.73 0)
+			(at 30.48 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5205,84 +5555,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 86.36 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "C28323"
-			(at 86.36 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 86.36 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference_1" ""
-			(at 86.36 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 86.36 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 86.36 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 86.36 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IMAX" ""
-			(at 86.36 125.73 0)
+			(at 30.48 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5293,15 +5566,236 @@
 			)
 		)
 		(pin "2"
-			(uuid "12dc1647-a526-4b4d-bcbb-2c7eb0082f40")
+			(uuid "996a6ba1-3e64-43df-9cbd-2e5838585fbf")
 		)
 		(pin "1"
-			(uuid "83858a7d-5732-4a14-86da-22bee5312685")
+			(uuid "e2bd1dd1-9349-4e9e-b5f5-542320613b32")
 		)
 		(instances
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "C53")
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Open")
+		(at 80.01 129.54 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1922a12c-abd6-4483-a347-8dd721277770")
+		(property "Reference" "JP1"
+			(at 88.9 129.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_3_Open"
+			(at 80.01 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+			(at 80.01 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 3-pole, open"
+			(at 80.01 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
+			(at 80.01 111.76 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
+			(at 80.01 109.22 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "1827e7ce-b0fc-474d-bffd-abfb70179aeb")
+		)
+		(pin "1"
+			(uuid "15060ecc-51d1-48d4-b214-4b5ba86f291e")
+		)
+		(pin "2"
+			(uuid "cba194de-b482-4ad2-962c-95193252b593")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 77.47 116.84 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b6ec351-5159-4248-875f-9a6e8644b588")
+		(property "Reference" "R51"
+			(at 80.01 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 80.01 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 79.248 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "1%"
+			(at 77.47 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 77.47 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 77.47 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 77.47 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IMAX" ""
+			(at 77.47 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ce29074-ab44-46f1-991d-d223de45ead9")
+		)
+		(pin "2"
+			(uuid "8fdeba2e-40fc-45d2-af90-03a6a3e0fefc")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -5626,165 +6120,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 113.03 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "25065df9-a59e-405c-bc7d-7016bf41c295")
-		(property "Reference" "C55"
-			(at 116.84 124.4599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1u"
-			(at 116.84 126.9999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 113.9952 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 113.03 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "C28323"
-			(at 113.03 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 113.03 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference_1" ""
-			(at 113.03 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 113.03 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 113.03 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 113.03 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IMAX" ""
-			(at 113.03 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2d3f5c19-a3d3-438e-a773-9d85cc094d44")
-		)
-		(pin "1"
-			(uuid "3c230891-410c-400a-a23e-5bdfbcac67ec")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "C55")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V0")
 		(at 203.2 100.33 0)
 		(unit 1)
@@ -5864,7 +6199,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 85.09 63.5 0)
+		(at 110.49 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5875,7 +6210,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a7b4cf8-2610-4976-9e25-18ceecc5feee")
 		(property "Reference" "#PWR0118"
-			(at 85.09 69.85 0)
+			(at 110.49 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5886,7 +6221,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 85.09 68.58 0)
+			(at 110.49 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5896,7 +6231,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 63.5 0)
+			(at 110.49 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5907,7 +6242,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 63.5 0)
+			(at 110.49 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5918,7 +6253,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 85.09 63.5 0)
+			(at 110.49 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5941,97 +6276,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:LDK130-12_SOT23_SOT353")
-		(at 46.99 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2a8c9beb-d70c-4a60-8dcb-fa317bf2ecb0")
-		(property "Reference" "U16"
-			(at 46.99 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LDK130M12R"
-			(at 46.99 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 46.99 114.935 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/29/10/f7/87/2f/66/47/f4/DM00076097.pdf/files/DM00076097.pdf/jcr:content/translations/en.DM00076097.pdf"
-			(at 46.99 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "300mA low dropout linear regulator, low quiescent current very, low noise, shutdown pin, 1.2V fixed positive output, SOT-23-5/SOT-353-5/SC-70-5"
-			(at 46.99 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "67f9acf0-7c90-4eea-856d-765a9274408a")
-		)
-		(pin "3"
-			(uuid "324236ca-c343-43eb-86a1-6f10f7fdd48f")
-		)
-		(pin "2"
-			(uuid "708458c3-03a2-47d8-a2ee-ef3354fb4c09")
-		)
-		(pin "1"
-			(uuid "3845b1c0-f097-4faf-af85-91becd6a9b88")
-		)
-		(pin "5"
-			(uuid "d79e3854-71a0-4ab7-9a1d-6118a9e749d2")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "U16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 31.75 99.06 0)
+		(at 33.02 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6042,7 +6288,7 @@
 		(fields_autoplaced yes)
 		(uuid "2ae02842-acea-4261-91cd-41a69f69cd94")
 		(property "Reference" "#PWR073"
-			(at 31.75 105.41 0)
+			(at 33.02 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6053,7 +6299,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 31.75 104.14 0)
+			(at 33.02 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6063,7 +6309,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 99.06 0)
+			(at 33.02 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6074,7 +6320,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 99.06 0)
+			(at 33.02 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6085,7 +6331,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 99.06 0)
+			(at 33.02 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8121,7 +8367,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V0")
-		(at 85.09 55.88 0)
+		(at 110.49 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8132,7 +8378,7 @@
 		(fields_autoplaced yes)
 		(uuid "484738a7-4aa5-45e7-b332-3330e45d134b")
 		(property "Reference" "#PWR0117"
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8143,7 +8389,7 @@
 			)
 		)
 		(property "Value" "+2V8"
-			(at 85.09 50.8 0)
+			(at 110.49 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8153,7 +8399,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 55.88 0)
+			(at 110.49 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8164,7 +8410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 55.88 0)
+			(at 110.49 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8175,7 +8421,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 85.09 55.88 0)
+			(at 110.49 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8192,84 +8438,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "#PWR0117")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 33.02 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4c77082d-f753-432f-9883-0fa006deee21")
-		(property "Reference" "#PWR0154"
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 33.02 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 33.02 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6bbb4319-1534-4fde-bcd6-0fc4d59f7413")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -8513,6 +8681,200 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 74.93 134.62 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "50c2799a-4035-4ff6-9e01-4925511a834c")
+		(property "Reference" "R52"
+			(at 77.47 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 77.47 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 76.708 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "1%"
+			(at 74.93 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 74.93 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 74.93 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 74.93 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IMAX" ""
+			(at 74.93 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4272412-559a-4ae6-b96d-f8a30968db82")
+		)
+		(pin "2"
+			(uuid "7a487195-0420-4254-aaf2-49bc0b77b073")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "510f2803-d403-479b-96f0-bbf4fa754110")
+		(property "Reference" "#PWR0155"
+			(at 74.93 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35915371-ef80-4473-a30f-beef55b85f51")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "#PWR0155")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 39.37 176.53 0)
 		(unit 1)
@@ -8591,8 +8953,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 59.69 124.46 0)
+		(lib_id "Device:R")
+		(at 85.09 134.62 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8601,31 +8964,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5583431f-e288-48de-b2fd-7aa96e2f11a6")
-		(property "Reference" "C66"
-			(at 63.5 123.1899 0)
+		(uuid "558dcbd2-f9cc-4ef3-8d65-ab88bf02965c")
+		(property "Reference" "R53"
+			(at 87.63 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "1u"
-			(at 63.5 125.7299 0)
+		(property "Value" "120k"
+			(at 87.63 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 60.6552 128.27 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 86.868 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8635,8 +8998,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 59.69 124.46 0)
+		(property "Datasheet" "1%"
+			(at 85.09 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8646,52 +9009,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 59.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "C28323"
-			(at 59.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 59.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference_1" ""
-			(at 59.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 59.69 124.46 0)
+		(property "Description" "Resistor"
+			(at 85.09 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8702,7 +9021,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 59.69 124.46 0)
+			(at 85.09 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8713,7 +9032,7 @@
 			)
 		)
 		(property "KLC_S5.1" ""
-			(at 59.69 124.46 0)
+			(at 85.09 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8724,7 +9043,7 @@
 			)
 		)
 		(property "IMAX" ""
-			(at 59.69 124.46 0)
+			(at 85.09 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8734,16 +9053,16 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "2d0594a0-cddb-45b7-a698-77af723a44cc")
-		)
 		(pin "1"
-			(uuid "429ee714-ccb4-4a5d-a203-4f92ece969f1")
+			(uuid "2a01382d-c4e5-470a-bac4-440047d29148")
+		)
+		(pin "2"
+			(uuid "cbbbf3e7-b910-439c-b626-22ea6e3a1069")
 		)
 		(instances
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "C66")
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -9673,6 +9992,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 29.21 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67348c93-f45d-4c25-8dd1-7a160bcc7540")
+		(property "Reference" "#PWR067"
+			(at 29.21 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 29.21 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "943f93b4-58bd-40d0-bfc8-aea4b5a2954f")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V0")
 		(at 208.28 74.93 0)
 		(unit 1)
@@ -9903,165 +10300,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "C45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 33.02 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "69aa5915-ae53-4d96-8286-e409a57c4ff2")
-		(property "Reference" "C64"
-			(at 36.83 123.1899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1u"
-			(at 36.83 125.7299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 33.9852 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "C28323"
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference_1" ""
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IMAX" ""
-			(at 33.02 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8c62c866-3312-41c3-bda9-83bd0bad35ea")
-		)
-		(pin "1"
-			(uuid "e230c6fc-ba0e-4d0f-b014-796b75644bc9")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -10299,84 +10537,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "C63")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 59.69 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6dd5be2e-5018-437a-821a-d0e27f52138f")
-		(property "Reference" "#PWR0161"
-			(at 59.69 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 59.69 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.69 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fa0fcb3e-17fb-402e-b98c-6398436c1ed5")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -11173,7 +11333,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 86.36 172.72 90)
+		(at 87.63 170.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11181,10 +11341,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7910bf7d-ad5c-4302-a0ff-8c06338a6496")
 		(property "Reference" "L2"
-			(at 86.36 167.64 90)
+			(at 93.472 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11193,8 +11352,8 @@
 				)
 			)
 		)
-		(property "Value" "15uH"
-			(at 86.36 170.18 90)
+		(property "Value" "15uH - SRN6045-150M"
+			(at 93.472 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11203,8 +11362,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 86.36 172.72 0)
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRN6045TA"
+			(at 87.63 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11215,7 +11374,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 172.72 0)
+			(at 87.63 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11226,7 +11385,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 86.36 172.72 0)
+			(at 87.63 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11237,7 +11396,7 @@
 			)
 		)
 		(property "Part" "C83454"
-			(at 86.36 172.72 0)
+			(at 87.63 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11248,7 +11407,7 @@
 			)
 		)
 		(property "Name" ""
-			(at 86.36 172.72 0)
+			(at 87.63 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11259,7 +11418,7 @@
 			)
 		)
 		(property "Reference_1" ""
-			(at 86.36 172.72 0)
+			(at 87.63 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11270,7 +11429,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 86.36 172.72 0)
+			(at 87.63 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11281,7 +11440,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 86.36 172.72 90)
+			(at 87.63 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11292,7 +11451,7 @@
 			)
 		)
 		(property "KLC_S5.1" ""
-			(at 86.36 172.72 90)
+			(at 87.63 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11303,7 +11462,7 @@
 			)
 		)
 		(property "IMAX" ""
-			(at 86.36 172.72 90)
+			(at 87.63 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11736,7 +11895,7 @@
 		(dnp no)
 		(uuid "805b27a7-3f7d-4a34-8269-e3a3455bfcb0")
 		(property "Reference" "C15"
-			(at 78.74 163.322 0)
+			(at 77.216 162.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11747,7 +11906,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 78.74 165.862 0)
+			(at 77.216 164.592 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11884,7 +12043,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 66.04 0)
+		(at 97.79 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11895,7 +12054,7 @@
 		(fields_autoplaced yes)
 		(uuid "8297be77-665b-4dc9-a850-8adc1dcd42cf")
 		(property "Reference" "#PWR0116"
-			(at 72.39 72.39 0)
+			(at 97.79 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11906,7 +12065,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 71.12 0)
+			(at 97.79 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11916,7 +12075,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 66.04 0)
+			(at 97.79 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11927,7 +12086,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 66.04 0)
+			(at 97.79 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11938,7 +12097,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 72.39 66.04 0)
+			(at 97.79 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12121,7 +12280,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:LDK130-12_SOT23_SOT353")
-		(at 45.72 93.98 0)
+		(at 46.99 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12132,7 +12291,7 @@
 		(fields_autoplaced yes)
 		(uuid "866a107a-6c30-4561-aa1c-bb4496669d6d")
 		(property "Reference" "U11"
-			(at 45.72 85.09 0)
+			(at 46.99 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12142,7 +12301,7 @@
 			)
 		)
 		(property "Value" "LDK130M12R"
-			(at 45.72 87.63 0)
+			(at 46.99 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12152,7 +12311,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 45.72 85.725 0)
+			(at 46.99 51.435 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12163,7 +12322,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/29/10/f7/87/2f/66/47/f4/DM00076097.pdf/files/DM00076097.pdf/jcr:content/translations/en.DM00076097.pdf"
-			(at 45.72 93.98 0)
+			(at 46.99 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12174,7 +12333,7 @@
 			)
 		)
 		(property "Description" "300mA low dropout linear regulator, low quiescent current very, low noise, shutdown pin, 1.2V fixed positive output, SOT-23-5/SOT-353-5/SC-70-5"
-			(at 45.72 93.98 0)
+			(at 46.99 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12210,85 +12369,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 100.33 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "866ab1fc-72d0-4d1f-84c5-0af9317cbb2d")
-		(property "Reference" "#PWR0171"
-			(at 100.33 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 100.33 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 100.33 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "444b3199-746e-4378-9a52-6580b764f72a")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0171")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 58.42 99.06 0)
+		(at 59.69 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12299,7 +12380,7 @@
 		(fields_autoplaced yes)
 		(uuid "870e56c0-20c0-4950-ab08-1e76f5d51acd")
 		(property "Reference" "#PWR079"
-			(at 58.42 105.41 0)
+			(at 59.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12310,7 +12391,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 104.14 0)
+			(at 59.69 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12320,7 +12401,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 99.06 0)
+			(at 59.69 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12331,7 +12412,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 99.06 0)
+			(at 59.69 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12342,7 +12423,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 99.06 0)
+			(at 59.69 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12630,6 +12711,97 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "FB3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Switching:TLV62569DBV")
+		(at 49.53 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92f1a287-d77e-4ca8-869e-5aca21a68e44")
+		(property "Reference" "U9"
+			(at 49.53 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV62569DBVR"
+			(at 49.53 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 50.8 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv62569.pdf"
+			(at 43.18 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "High Efficiency Synchronous Buck Converter, Adjustable Output 0.6V-5.5V, 2A, SOT-23-5"
+			(at 49.53 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "fbaedf49-9d58-4f06-93ab-2ced63f5bde6")
+		)
+		(pin "3"
+			(uuid "bfe77d47-0196-448a-aa2b-fab777a37f07")
+		)
+		(pin "2"
+			(uuid "27444b5d-effb-4c16-b207-e44f6bd9a19e")
+		)
+		(pin "4"
+			(uuid "04f38d32-ba3c-4045-948e-0691b3117b99")
+		)
+		(pin "1"
+			(uuid "be1366da-1193-423d-b288-864c9b808c37")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -13146,7 +13318,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V0")
-		(at 58.42 91.44 0)
+		(at 59.69 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13157,7 +13329,7 @@
 		(fields_autoplaced yes)
 		(uuid "9c6898ad-a03b-4425-8fef-9a26f78bdaaa")
 		(property "Reference" "#PWR078"
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13168,7 +13340,7 @@
 			)
 		)
 		(property "Value" "+1V2"
-			(at 58.42 86.36 0)
+			(at 59.69 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13178,7 +13350,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 91.44 0)
+			(at 59.69 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13189,7 +13361,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 91.44 0)
+			(at 59.69 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13200,7 +13372,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 91.44 0)
+			(at 59.69 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13217,95 +13389,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "#PWR078")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:LDK130-12_SOT23_SOT353")
-		(at 100.33 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a0eab87e-6cdd-4b2a-886f-1fc92b8b28ac")
-		(property "Reference" "U15"
-			(at 100.33 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LDK130M11R"
-			(at 100.33 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 100.33 116.205 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/29/10/f7/87/2f/66/47/f4/DM00076097.pdf/files/DM00076097.pdf/jcr:content/translations/en.DM00076097.pdf"
-			(at 100.33 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "300mA low dropout linear regulator, low quiescent current very, low noise, shutdown pin, 1.2V fixed positive output, SOT-23-5/SOT-353-5/SC-70-5"
-			(at 100.33 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "45422578-6a5b-42e0-b8d5-ff3ef0d51860")
-		)
-		(pin "3"
-			(uuid "d72ebeca-416e-472e-8f83-dfd823141c26")
-		)
-		(pin "2"
-			(uuid "7f7d6012-60f4-489d-afc3-25882be37435")
-		)
-		(pin "1"
-			(uuid "9a3be88b-642b-4354-8650-6ca8c4f7c170")
-		)
-		(pin "5"
-			(uuid "3aced2c0-d863-4b69-86ab-6d0a1579c641")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -13705,165 +13788,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 113.03 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a69cff74-7b75-45fb-a293-7d1ca4a8dce0")
-		(property "Reference" "C67"
-			(at 116.84 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1u"
-			(at 116.84 95.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 113.9952 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "C28323"
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference_1" ""
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IMAX" ""
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "281f0626-9016-4b9b-9fbc-66e41d950705")
-		)
-		(pin "1"
-			(uuid "6bd311b6-900a-404d-8c2e-1d9fc8d8b442")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "C67")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 96.52 173.99 0)
 		(unit 1)
@@ -14095,84 +14019,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "#PWR039")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 113.03 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a9120085-aa07-4bac-82e2-30114c3e9b9e")
-		(property "Reference" "#PWR0163"
-			(at 113.03 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 113.03 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 113.03 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 113.03 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a99ac08-c491-41da-bfd2-343d538fa9a2")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -14417,7 +14263,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V0")
-		(at 113.03 121.92 0)
+		(at 77.47 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14426,9 +14272,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "acadce1a-7329-47c9-8ac6-38290a4bfb09")
+		(uuid "af1d016a-636c-4cce-97b0-3d59592dd10b")
 		(property "Reference" "#PWR080"
-			(at 113.03 125.73 0)
+			(at 77.47 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14438,8 +14284,8 @@
 				)
 			)
 		)
-		(property "Value" "+1V1"
-			(at 113.03 116.84 0)
+		(property "Value" "VCC_S_MIPI"
+			(at 77.47 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14449,7 +14295,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 121.92 0)
+			(at 77.47 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14460,7 +14306,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 121.92 0)
+			(at 77.47 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14471,7 +14317,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.03 121.92 0)
+			(at 77.47 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14482,7 +14328,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1e7010e0-2d57-4415-9a08-32723c11ef76")
+			(uuid "e006b21e-76f1-457a-b940-8d163fdf253c")
 		)
 		(instances
 			(project "CrossLinkNxMipi"
@@ -14566,84 +14412,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "#PWR048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 86.36 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b056840e-6a31-4632-9f1a-26d7fbd290ba")
-		(property "Reference" "#PWR0156"
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 86.36 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 86.36 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6ecc73c-6a24-4af0-b124-38ead797b3cb")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -14802,162 +14570,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "C44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 86.36 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b39f30de-f8a0-4887-84dd-9b707c38ef52")
-		(property "Reference" "#PWR0157"
-			(at 86.36 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 86.36 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "30015602-602d-4a8e-ac9b-c4020e5cf3c2")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0157")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 46.99 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b6a3359f-b77d-4863-835c-54197939764f")
-		(property "Reference" "#PWR0172"
-			(at 46.99 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 46.99 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 46.99 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d9bd2005-af41-4af1-8fa1-307b41870ce8")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0172")
 					(unit 1)
 				)
 			)
@@ -15280,7 +14892,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 31.75 95.25 0)
+		(at 33.02 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15290,7 +14902,7 @@
 		(dnp no)
 		(uuid "be150ba5-47b1-4d95-8439-049099e20613")
 		(property "Reference" "C52"
-			(at 23.622 95.25 0)
+			(at 24.892 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15301,7 +14913,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 35.56 96.5199 0)
+			(at 36.83 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15312,7 +14924,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 32.7152 99.06 0)
+			(at 33.9852 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15323,7 +14935,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15334,7 +14946,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15345,7 +14957,7 @@
 			)
 		)
 		(property "Part" "C28323"
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15356,7 +14968,7 @@
 			)
 		)
 		(property "Name" ""
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15367,7 +14979,7 @@
 			)
 		)
 		(property "Reference_1" ""
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15378,7 +14990,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15389,7 +15001,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15400,7 +15012,7 @@
 			)
 		)
 		(property "KLC_S5.1" ""
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15411,7 +15023,7 @@
 			)
 		)
 		(property "IMAX" ""
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15431,84 +15043,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "C52")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 113.03 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "beee674b-fda4-4990-85f4-ce1d2609ac81")
-		(property "Reference" "#PWR081"
-			(at 113.03 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 113.03 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 113.03 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 113.03 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "715fd72f-aad2-4500-81fa-da8073fa99f7")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -15594,7 +15128,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 31.75 91.44 0)
+		(at 33.02 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15605,7 +15139,7 @@
 		(fields_autoplaced yes)
 		(uuid "bf2357e7-08f2-4cb5-b5a9-d5f09599d197")
 		(property "Reference" "#PWR069"
-			(at 31.75 95.25 0)
+			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15616,7 +15150,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 31.75 86.36 0)
+			(at 33.02 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15626,7 +15160,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 91.44 0)
+			(at 33.02 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15637,7 +15171,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 91.44 0)
+			(at 33.02 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15648,7 +15182,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 31.75 91.44 0)
+			(at 33.02 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15749,6 +15283,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 67.31 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6dd2e29-7d2a-4d69-87d9-c83765992aea")
+		(property "Reference" "#PWR0156"
+			(at 67.31 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 67.31 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 67.31 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5578803c-6b19-4a4a-8903-4df8cb3ac0b5")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "#PWR0156")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V0")
 		(at 262.89 130.81 0)
 		(unit 1)
@@ -15828,7 +15440,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 30.48 163.83 0)
+		(at 30.48 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15839,7 +15451,7 @@
 		(fields_autoplaced yes)
 		(uuid "ca490c4c-d0ae-472f-a61f-bf9d9ed67c31")
 		(property "Reference" "#PWR0107"
-			(at 30.48 170.18 0)
+			(at 30.48 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15850,7 +15462,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 30.48 168.91 0)
+			(at 30.48 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15860,7 +15472,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 163.83 0)
+			(at 30.48 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15871,7 +15483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 163.83 0)
+			(at 30.48 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15882,7 +15494,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 30.48 163.83 0)
+			(at 30.48 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16065,7 +15677,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 85.09 59.69 0)
+		(at 110.49 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16076,7 +15688,7 @@
 		(fields_autoplaced yes)
 		(uuid "cf66019c-1c08-4973-8549-ddf3e1675fc7")
 		(property "Reference" "C60"
-			(at 88.9 58.4199 0)
+			(at 114.3 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16087,7 +15699,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 88.9 60.9599 0)
+			(at 114.3 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16098,7 +15710,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 86.0552 63.5 0)
+			(at 111.4552 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16109,7 +15721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16120,7 +15732,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16131,7 +15743,7 @@
 			)
 		)
 		(property "Part" "C28323"
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16142,7 +15754,7 @@
 			)
 		)
 		(property "Name" ""
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16153,7 +15765,7 @@
 			)
 		)
 		(property "Reference_1" ""
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16164,7 +15776,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16175,7 +15787,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16186,7 +15798,7 @@
 			)
 		)
 		(property "KLC_S5.1" ""
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16197,7 +15809,7 @@
 			)
 		)
 		(property "IMAX" ""
-			(at 85.09 59.69 0)
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16672,242 +16284,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V0")
-		(at 113.03 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d3963499-25f9-4ae0-99c6-3c4e63dfb63d")
-		(property "Reference" "#PWR0162"
-			(at 113.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+1V1"
-			(at 113.03 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 113.03 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 113.03 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4b1c78bb-227d-43db-811b-f284e49e785c")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0162")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 86.36 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d43b4807-85cb-4020-9f22-38ce93a493f0")
-		(property "Reference" "C65"
-			(at 79.248 91.948 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1u"
-			(at 90.17 95.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 87.3252 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "C28323"
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference_1" ""
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IMAX" ""
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "17595089-35ce-422e-ab8b-9e9c1ff0094a")
-		)
-		(pin "1"
-			(uuid "3908fd62-01d3-4592-a38d-b660f22212e6")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "C65")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 271.78 26.67 0)
 		(unit 1)
@@ -17067,8 +16443,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V0")
-		(at 59.69 120.65 0)
+		(lib_id "power:GND")
+		(at 30.48 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17077,9 +16453,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d5d33118-ac2d-4559-aad2-ee8b85e59343")
-		(property "Reference" "#PWR0160"
-			(at 59.69 124.46 0)
+		(uuid "d67b0964-e7d1-4dfe-8b7e-210433d33fe0")
+		(property "Reference" "#PWR0154"
+			(at 30.48 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17089,8 +16465,8 @@
 				)
 			)
 		)
-		(property "Value" "+1V2"
-			(at 59.69 115.57 0)
+		(property "Value" "GND"
+			(at 30.48 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17100,7 +16476,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 120.65 0)
+			(at 30.48 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17111,7 +16487,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 120.65 0)
+			(at 30.48 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17121,8 +16497,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 59.69 120.65 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 30.48 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17133,12 +16509,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9b9e472b-e107-4da8-8208-4cb69c33cbca")
+			(uuid "e0195b0d-3142-4792-9094-5a203fb88b99")
 		)
 		(instances
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0160")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -17305,7 +16681,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 58.42 59.69 0)
+		(at 83.82 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17315,7 +16691,7 @@
 		(dnp no)
 		(uuid "deb88c92-9d64-4f01-9bb0-a3d60e058a5f")
 		(property "Reference" "C25"
-			(at 49.022 59.944 0)
+			(at 74.422 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17326,7 +16702,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 60.96 62.738 0)
+			(at 86.36 62.738 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17337,7 +16713,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 59.3852 63.5 0)
+			(at 84.7852 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17348,7 +16724,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17359,7 +16735,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17370,7 +16746,7 @@
 			)
 		)
 		(property "Part" "C28323"
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17381,7 +16757,7 @@
 			)
 		)
 		(property "Name" ""
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17392,7 +16768,7 @@
 			)
 		)
 		(property "Reference_1" ""
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17403,7 +16779,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17414,7 +16790,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17425,7 +16801,7 @@
 			)
 		)
 		(property "KLC_S5.1" ""
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17436,7 +16812,7 @@
 			)
 		)
 		(property "IMAX" ""
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17456,84 +16832,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "C25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 33.02 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e073683c-c565-4c4c-b419-4e853c487fc8")
-		(property "Reference" "#PWR0155"
-			(at 33.02 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 33.02 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 33.02 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6320ae02-d82c-4657-902b-5564a1fbeaf4")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -17619,7 +16917,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 58.42 55.88 0)
+		(at 83.82 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17630,7 +16928,7 @@
 		(fields_autoplaced yes)
 		(uuid "e4e48222-7692-498a-a389-cbd1f542bce8")
 		(property "Reference" "#PWR0114"
-			(at 58.42 59.69 0)
+			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17641,7 +16939,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 58.42 50.8 0)
+			(at 83.82 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17651,7 +16949,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 55.88 0)
+			(at 83.82 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17662,7 +16960,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 55.88 0)
+			(at 83.82 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17673,7 +16971,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 58.42 55.88 0)
+			(at 83.82 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18248,6 +17546,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:L")
+		(at 60.96 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7bfc732-d138-44be-9e16-c8397a721c6b")
+		(property "Reference" "L1"
+			(at 60.96 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2u"
+			(at 60.96 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+			(at 60.96 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 60.96 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "277f778f-8796-4ad1-aa6e-4e50befce828")
+		)
+		(pin "2"
+			(uuid "086cbe05-5d52-4155-aca3-f63c4040e82b")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V0")
 		(at 195.58 133.35 0)
 		(unit 1)
@@ -18327,7 +17705,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 58.42 95.25 0)
+		(at 59.69 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18338,7 +17716,7 @@
 		(fields_autoplaced yes)
 		(uuid "e9c40280-5838-41c5-acc4-c2f05dbe67e2")
 		(property "Reference" "C54"
-			(at 62.23 93.9799 0)
+			(at 63.5 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18349,7 +17727,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 62.23 96.5199 0)
+			(at 63.5 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18360,7 +17738,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 59.3852 99.06 0)
+			(at 60.6552 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18371,7 +17749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18382,7 +17760,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18393,7 +17771,7 @@
 			)
 		)
 		(property "Part" "C28323"
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18404,7 +17782,7 @@
 			)
 		)
 		(property "Name" ""
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18415,7 +17793,7 @@
 			)
 		)
 		(property "Reference_1" ""
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18426,7 +17804,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18437,7 +17815,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18448,7 +17826,7 @@
 			)
 		)
 		(property "KLC_S5.1" ""
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18459,7 +17837,7 @@
 			)
 		)
 		(property "IMAX" ""
-			(at 58.42 95.25 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18644,86 +18022,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 86.36 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ec9c5a7a-63c8-4453-b230-a0d076e48be5")
-		(property "Reference" "#PWR075"
-			(at 86.36 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 86.36 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b5cb414-c7bd-4151-9d59-5eccc48e2136")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR075")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Linear:LDK130-12_SOT23_SOT353")
-		(at 72.39 58.42 0)
+		(at 97.79 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18734,7 +18034,7 @@
 		(fields_autoplaced yes)
 		(uuid "ecf07263-cb0d-417c-98c9-ec925567af3d")
 		(property "Reference" "U10"
-			(at 72.39 49.53 0)
+			(at 97.79 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18744,7 +18044,7 @@
 			)
 		)
 		(property "Value" "LDK130M28RY"
-			(at 72.39 52.07 0)
+			(at 97.79 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18754,7 +18054,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 72.39 50.165 0)
+			(at 97.79 50.165 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18765,7 +18065,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/29/10/f7/87/2f/66/47/f4/DM00076097.pdf/files/DM00076097.pdf/jcr:content/translations/en.DM00076097.pdf"
-			(at 72.39 58.42 0)
+			(at 97.79 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18776,7 +18076,7 @@
 			)
 		)
 		(property "Description" "300mA low dropout linear regulator, low quiescent current very, low noise, shutdown pin, 1.2V fixed positive output, SOT-23-5/SOT-353-5/SC-70-5"
-			(at 72.39 58.42 0)
+			(at 97.79 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19207,6 +18507,165 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 49.53 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4059e99-a5cf-4f19-960b-f1ef68662907")
+		(property "Reference" "#PWR0153"
+			(at 49.53 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 49.53 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7596a949-9f28-431c-8429-2c2655109fb0")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "#PWR0153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 67.31 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4bed960-d4fd-4b31-a0ad-65139bf8f3fb")
+		(property "Reference" "C53"
+			(at 59.944 121.412 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 60.452 123.698 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 68.2752 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 67.31 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5000bb24-3577-4d19-9ff2-ea7ec1279ae2")
+		)
+		(pin "1"
+			(uuid "299145bf-e537-4cff-ace1-ab7b27077479")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V0")
 		(at 173.99 22.86 0)
 		(unit 1)
@@ -19516,84 +18975,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
 					(reference "C32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 100.33 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fd205308-46d0-4d09-8eba-7a03232bb73d")
-		(property "Reference" "#PWR0159"
-			(at 100.33 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 100.33 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 100.33 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c7af8766-220a-40c8-aefe-271c4e6336ba")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "#PWR0159")
 					(unit 1)
 				)
 			)
