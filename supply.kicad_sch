@@ -2034,16 +2034,6 @@
 		)
 		(uuid "2e0a2b85-296a-445e-b36c-cd94220c79eb")
 	)
-	(text "+táp csatlakozó!!!!"
-		(exclude_from_sim no)
-		(at 25.908 147.828 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "544a9430-023c-4815-8be1-9690d0b39bfc")
-	)
 	(text "CrossLink-NX Family\n59.o"
 		(exclude_from_sim no)
 		(at 222.504 91.44 0)
@@ -2197,12 +2187,6 @@
 		(uuid "2d594e08-6255-4730-864d-59747199d2ac")
 	)
 	(junction
-		(at 236.22 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2e323535-1557-4674-8c43-53d0bf51a9a2")
-	)
-	(junction
 		(at 185.42 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2261,12 +2245,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4602b459-b0e2-4f28-abf2-70262f855b3d")
-	)
-	(junction
-		(at 236.22 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "479e5dfc-ebe0-4690-b07c-9949a39a5b1c")
 	)
 	(junction
 		(at 254 102.87)
@@ -2381,6 +2359,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6cbd6df5-b206-4ec0-be4c-f0b6f3d3c39b")
+	)
+	(junction
+		(at 271.78 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "70f6a5ee-dd66-403c-9f75-f03f658b1e33")
 	)
 	(junction
 		(at 213.36 100.33)
@@ -2525,6 +2509,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9862364-da85-4861-b3a5-e930ed278eaf")
+	)
+	(junction
+		(at 271.78 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1ff099f-655b-4e6b-ae8d-21817669fae8")
 	)
 	(junction
 		(at 59.69 27.94)
@@ -2880,6 +2870,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 22.86) (xy 283.21 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "447e48f6-716f-4bfa-9de2-338b3b9e11cb")
+	)
+	(wire
+		(pts
 			(xy 53.34 91.44) (xy 58.42 91.44)
 		)
 		(stroke
@@ -2990,6 +2990,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 30.48) (xy 283.21 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67f5ad09-acb1-4ac6-b22a-087db86fc9a6")
+	)
+	(wire
+		(pts
 			(xy 212.09 48.26) (xy 223.52 48.26)
 		)
 		(stroke
@@ -3027,16 +3037,6 @@
 			(type default)
 		)
 		(uuid "703e7687-39a1-42f7-90c8-e0240e5396a6")
-	)
-	(wire
-		(pts
-			(xy 236.22 55.88) (xy 248.92 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70a20e2b-6b85-4261-92fe-cfa6ee0715a1")
 	)
 	(wire
 		(pts
@@ -3187,16 +3187,6 @@
 			(type default)
 		)
 		(uuid "941f9e31-aee2-4bc4-99fa-ef1ca0f4cb17")
-	)
-	(wire
-		(pts
-			(xy 236.22 48.26) (xy 248.92 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b41c4f9-d0f5-463f-b2fb-8aafc655a922")
 	)
 	(wire
 		(pts
@@ -11971,6 +11961,165 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 283.21 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "859eec37-7571-4ba0-aa9d-73dcc76d1b9e")
+		(property "Reference" "C50"
+			(at 287.02 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 287.02 27.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 284.1752 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 283.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 283.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "C14663"
+			(at 283.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" ""
+			(at 283.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reference_1" ""
+			(at 283.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 283.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 283.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 283.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IMAX" ""
+			(at 283.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8bdb7246-88f7-4176-8d52-ddc4a26fbdbb")
+		)
+		(pin "1"
+			(uuid "1c992922-b4f3-48fc-9930-8fca1e640009")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
+					(reference "C50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Linear:LDK130-12_SOT23_SOT353")
 		(at 45.72 93.98 0)
 		(unit 1)
@@ -16997,165 +17146,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 248.92 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d6b90895-e432-4480-8d68-7c395641c2c1")
-		(property "Reference" "C37"
-			(at 252.73 50.7999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 252.73 53.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 249.8852 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 248.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "C14663"
-			(at 248.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Name" ""
-			(at 248.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference_1" ""
-			(at 248.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 248.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 248.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 248.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IMAX" ""
-			(at 248.92 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "91247eaa-e300-4c06-aa9e-36c71b1ae834")
-		)
-		(pin "1"
-			(uuid "e6189de9-f21d-411f-bc82-04aeabec0bce")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/f1e7ee05-eab8-439f-8189-9897f3042dd1"
-					(reference "C37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 173.99 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -19395,7 +19385,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "10u"
 			(at 189.23 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)

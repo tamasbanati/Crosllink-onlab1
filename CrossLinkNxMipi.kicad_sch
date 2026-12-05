@@ -3114,16 +3114,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "minél közelebb a lábakhoz"
-		(exclude_from_sim no)
-		(at 167.64 53.34 0)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-		)
-		(uuid "312ab5c6-6940-4125-b352-71510394cd1b")
-	)
 	(text "csak ide lehet bekötni"
 		(exclude_from_sim no)
 		(at 93.726 108.966 0)

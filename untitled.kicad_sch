@@ -3363,16 +3363,6 @@
 		)
 		(uuid "e5098146-65d9-4204-a9dd-c55cc28a08c3")
 	)
-	(text "connect if cam3"
-		(exclude_from_sim no)
-		(at 146.558 42.418 0)
-		(effects
-			(font
-				(size 0.508 0.508)
-			)
-		)
-		(uuid "e88f6cbc-8def-460c-9889-4731ab851da2")
-	)
 	(junction
 		(at 157.48 55.88)
 		(diameter 0)
@@ -3440,6 +3430,12 @@
 		(uuid "550c09fd-149c-4439-bf2f-b13d70fa17fa")
 	)
 	(junction
+		(at 154.94 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a73f78e-a15f-4924-acca-c70ef35a7129")
+	)
+	(junction
 		(at 53.34 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3452,10 +3448,10 @@
 		(uuid "7b26f986-7fce-4a2f-9527-f0ca4e9920af")
 	)
 	(junction
-		(at 205.74 66.04)
+		(at 262.89 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "83ab1ed7-989c-433c-9bbb-b4b899e0feb6")
+		(uuid "7f705b6d-3bb8-4911-bee0-b8cded3eac88")
 	)
 	(junction
 		(at 214.63 66.04)
@@ -3468,6 +3464,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "868fa2d8-6f86-44f6-a095-6cb698333855")
+	)
+	(junction
+		(at 252.73 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90434de2-ff30-40e5-b221-c55c4f5c2a95")
 	)
 	(junction
 		(at 140.97 45.72)
@@ -3518,18 +3520,6 @@
 		(uuid "d6519a36-148e-4938-8259-628bc796c87b")
 	)
 	(junction
-		(at 201.93 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dac66b17-91d7-4efc-b53a-55695741f165")
-	)
-	(junction
-		(at 140.97 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f2b8acc4-4298-4037-b5eb-af442a1c8723")
-	)
-	(junction
 		(at 25.4 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3551,7 +3541,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 68.58) (xy 251.46 68.58)
+			(xy 270.51 68.58) (xy 252.73 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3601,7 +3591,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 66.04) (xy 243.84 66.04)
+			(xy 270.51 66.04) (xy 262.89 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3628,16 +3618,6 @@
 			(type default)
 		)
 		(uuid "17ba98e0-98d7-43b8-9b7f-a52ccd3bc2f3")
-	)
-	(wire
-		(pts
-			(xy 173.99 116.84) (xy 118.11 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b537f75-bdc1-4575-ae90-14a2933dfb9a")
 	)
 	(wire
 		(pts
@@ -3751,7 +3731,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 68.58) (xy 149.86 68.58)
+			(xy 140.97 68.58) (xy 143.51 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3881,16 +3861,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 53.34) (xy 160.02 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b100187-1287-46fb-a681-e9cc40264beb")
-	)
-	(wire
-		(pts
 			(xy 25.4 63.5) (xy 60.96 63.5)
 		)
 		(stroke
@@ -3931,23 +3901,13 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 114.3) (xy 115.57 114.3)
+			(xy 120.65 114.3) (xy 190.5 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "554b98eb-d0f5-4827-a4b0-ab67e87a77e9")
-	)
-	(wire
-		(pts
-			(xy 140.97 38.1) (xy 140.97 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55a08854-6071-452f-93d8-e9067bf1b5b0")
 	)
 	(wire
 		(pts
@@ -3961,7 +3921,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 91.44) (xy 201.93 91.44)
+			(xy 189.23 91.44) (xy 252.73 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4001,16 +3961,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 43.18) (xy 146.05 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66b54052-a0b2-45ef-a87b-7d0085a31294")
-	)
-	(wire
-		(pts
 			(xy 189.23 33.02) (xy 189.23 40.64)
 		)
 		(stroke
@@ -4028,16 +3978,6 @@
 			(type default)
 		)
 		(uuid "69aa1c4b-6ba9-4ea9-b2f6-5b72b13eca9e")
-	)
-	(wire
-		(pts
-			(xy 205.74 66.04) (xy 205.74 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b7c3f5f-56cf-4e7f-a9c6-118b16c4f5bc")
 	)
 	(wire
 		(pts
@@ -4081,7 +4021,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 116.84) (xy 107.95 116.84)
+			(xy 120.65 116.84) (xy 173.99 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4151,7 +4091,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 125.73) (xy 200.66 125.73)
+			(xy 200.66 125.73) (xy 262.89 125.73)
 		)
 		(stroke
 			(width 0)
@@ -4181,6 +4121,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 68.58) (xy 154.94 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bb0f385-1db1-43d6-97a7-e3d0927649ba")
+	)
+	(wire
+		(pts
 			(xy 53.34 129.54) (xy 53.34 135.89)
 		)
 		(stroke
@@ -4188,6 +4138,16 @@
 			(type default)
 		)
 		(uuid "8c65366c-2fc7-4cf5-8fa8-d70d5acfe978")
+	)
+	(wire
+		(pts
+			(xy 252.73 68.58) (xy 251.46 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f4cda94-c8c5-4888-8f4a-022884b9ac70")
 	)
 	(wire
 		(pts
@@ -4361,6 +4321,26 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 91.44) (xy 252.73 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4334c8a-4679-47b0-ba59-a9eed6e8841e")
+	)
+	(wire
+		(pts
+			(xy 154.94 43.18) (xy 154.94 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4fef216-05bb-448d-8e9b-6f060a2094c9")
+	)
+	(wire
+		(pts
 			(xy 160.02 58.42) (xy 127 58.42)
 		)
 		(stroke
@@ -4401,6 +4381,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 66.04) (xy 243.84 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf68ae11-bf7b-48d4-bb59-19fa7090ec1c")
+	)
+	(wire
+		(pts
 			(xy 134.62 54.61) (xy 134.62 60.96)
 		)
 		(stroke
@@ -4408,16 +4398,6 @@
 			(type default)
 		)
 		(uuid "cf8fa539-188f-4fdc-9339-a3f5f0f7dad0")
-	)
-	(wire
-		(pts
-			(xy 201.93 68.58) (xy 201.93 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d41a4bfd-8e2a-434f-b9b3-532d14511d2d")
 	)
 	(wire
 		(pts
@@ -4431,7 +4411,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 43.18) (xy 140.97 45.72)
+			(xy 140.97 38.1) (xy 140.97 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4461,7 +4441,37 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 43.18) (xy 160.02 43.18)
+			(xy 154.94 68.58) (xy 160.02 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc055500-1556-4485-9a91-f8d9da73c833")
+	)
+	(wire
+		(pts
+			(xy 152.4 53.34) (xy 160.02 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e161a94b-1a4c-40e3-bc0d-45c163fb17b3")
+	)
+	(wire
+		(pts
+			(xy 262.89 125.73) (xy 262.89 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eae2c0e4-507a-45fc-9c99-5dc83215c59e")
+	)
+	(wire
+		(pts
+			(xy 154.94 43.18) (xy 160.02 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4539,18 +4549,8 @@
 		)
 		(uuid "fb6a4187-aed4-42d7-851e-b8c9a1e0db6d")
 	)
-	(wire
-		(pts
-			(xy 125.73 114.3) (xy 190.5 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fff03bae-6a56-4607-87c3-e5ae7add0155")
-	)
 	(label "NX_I2C_SCL_CONN"
-		(at 205.74 119.38 90)
+		(at 214.63 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4591,7 +4591,7 @@
 	)
 	(global_label "S_SDA"
 		(shape input)
-		(at 255.27 68.58 0)
+		(at 270.51 68.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4601,7 +4601,7 @@
 		)
 		(uuid "01faa0ad-921e-439b-b766-e4f04e2173a3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 264.0004 68.58 0)
+			(at 279.2404 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4639,7 +4639,7 @@
 	)
 	(global_label "SCL"
 		(shape input)
-		(at 104.14 114.3 180)
+		(at 120.65 114.3 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4649,7 +4649,7 @@
 		)
 		(uuid "206d3d83-c91b-4da9-8fde-6d1cd513fec8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.6472 114.3 0)
+			(at 114.1572 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4855,7 +4855,7 @@
 	)
 	(global_label "MCLK_OSC"
 		(shape input)
-		(at 154.94 53.34 180)
+		(at 152.4 53.34 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4865,7 +4865,7 @@
 		)
 		(uuid "7a59fa4d-daa8-48e7-bca4-57294b8456c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 142.1577 53.34 0)
+			(at 139.6177 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5095,7 +5095,7 @@
 	)
 	(global_label "SDA"
 		(shape input)
-		(at 104.14 116.84 180)
+		(at 120.65 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5105,7 +5105,7 @@
 		)
 		(uuid "b8ed2739-caca-414e-9ed4-f9f457354d99")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.5867 116.84 0)
+			(at 114.0967 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5287,7 +5287,7 @@
 	)
 	(global_label "S_SCL"
 		(shape input)
-		(at 255.27 66.04 0)
+		(at 270.51 66.04 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5297,7 +5297,7 @@
 		)
 		(uuid "e9c4a164-6843-42b1-bf64-42530d409577")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 263.9399 66.04 0)
+			(at 279.1799 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6090,203 +6090,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/cd22cb86-6ce6-4b1b-9312-a60b219fd237"
 					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V0")
-		(at 120.65 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3c8d548e-8b0b-4d81-a3db-b594900baaf9")
-		(property "Reference" "#PWR0152"
-			(at 120.65 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+1V8"
-			(at 120.65 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 120.65 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 120.65 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6cb0f9a3-aa7d-41d2-8f45-f569ad9b8e1c")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/cd22cb86-6ce6-4b1b-9312-a60b219fd237"
-					(reference "#PWR0152")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:BSS138")
-		(at 120.65 111.76 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3f7bd50a-4473-400e-8579-8bfc199e4058")
-		(property "Reference" "Q7"
-			(at 120.65 120.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BSS138"
-			(at 120.65 118.11 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 122.555 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 124.46 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-			(at 120.65 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 120.65 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 120.65 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IMAX" ""
-			(at 120.65 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "cc2057ae-b6be-4556-89f3-7575a107fc83")
-		)
-		(pin "2"
-			(uuid "f1afb33a-3d8f-43ef-bb22-0332ce885ebe")
-		)
-		(pin "1"
-			(uuid "6ee1f0f8-e84f-4967-9955-25d469fda8b2")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/cd22cb86-6ce6-4b1b-9312-a60b219fd237"
-					(reference "Q7")
 					(unit 1)
 				)
 			)
@@ -7638,7 +7441,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 154.94 68.58 0)
+		(at 148.59 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7648,7 +7451,7 @@
 		(dnp no)
 		(uuid "7761ede8-e5ed-45a5-b115-646584d94c69")
 		(property "Reference" "JP4"
-			(at 154.432 66.04 0)
+			(at 148.082 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7658,7 +7461,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 154.686 84.582 0)
+			(at 148.336 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7668,7 +7471,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 154.94 68.58 0)
+			(at 148.59 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7679,7 +7482,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 76.2 0)
+			(at 148.59 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7690,7 +7493,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 154.94 73.66 0)
+			(at 148.59 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7701,7 +7504,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 154.94 68.58 0)
+			(at 148.59 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7712,7 +7515,7 @@
 			)
 		)
 		(property "KLC_S5.1" ""
-			(at 154.94 68.58 0)
+			(at 148.59 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7723,7 +7526,7 @@
 			)
 		)
 		(property "IMAX" ""
-			(at 154.94 68.58 0)
+			(at 148.59 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7743,124 +7546,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/cd22cb86-6ce6-4b1b-9312-a60b219fd237"
 					(reference "JP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:BSS138")
-		(at 113.03 119.38 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "78c1686a-bebb-479e-9282-c9af60f4ac69")
-		(property "Reference" "Q8"
-			(at 113.03 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BSS138"
-			(at 113.03 113.03 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 114.935 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 116.84 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-			(at 113.03 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 113.03 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 113.03 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IMAX" ""
-			(at 113.03 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "ace38f62-3c88-47e6-b430-1e18e51a53b3")
-		)
-		(pin "2"
-			(uuid "390e4680-12d6-4135-b520-e69b7283b582")
-		)
-		(pin "1"
-			(uuid "0c9cc994-9d35-481b-9e54-729c51dcbe57")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/cd22cb86-6ce6-4b1b-9312-a60b219fd237"
-					(reference "Q8")
 					(unit 1)
 				)
 			)
@@ -8133,195 +7818,6 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/cd22cb86-6ce6-4b1b-9312-a60b219fd237"
 					(reference "#PWR0100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 151.13 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "898800ff-1bde-43ac-8cd0-614415a3562d")
-		(property "Reference" "JP3"
-			(at 141.732 23.368 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SolderJumper_2_Open"
-			(at 141.732 25.908 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 151.13 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 151.13 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 151.13 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S5.1" ""
-			(at 151.13 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IMAX" ""
-			(at 151.13 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c0d96f3-ad1b-493c-9565-65d89bc7341b")
-		)
-		(pin "2"
-			(uuid "f823ccc7-144f-4844-baeb-5d438060ecac")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/cd22cb86-6ce6-4b1b-9312-a60b219fd237"
-					(reference "JP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V0")
-		(at 113.03 124.46 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8bf7da6d-8538-4128-bb13-9831db677db4")
-		(property "Reference" "#PWR0153"
-			(at 113.03 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+1V8"
-			(at 113.03 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 113.03 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 113.03 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "61fce869-9856-4caf-a55e-4dc27ed61e45")
-		)
-		(instances
-			(project "CrossLinkNxMipi"
-				(path "/46caf482-0a1b-4450-9187-1eda40630f22/cd22cb86-6ce6-4b1b-9312-a60b219fd237"
-					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -8866,6 +8362,7 @@
 	(symbol
 		(lib_id "Device:C")
 		(at 73.66 133.35 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8875,7 +8372,7 @@
 		(dnp no)
 		(uuid "b88a7d8c-b76c-417c-9bcf-fc8d8caae753")
 		(property "Reference" "C59"
-			(at 67.31 131.064 0)
+			(at 80.01 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8886,7 +8383,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 67.31 133.604 0)
+			(at 80.01 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8897,7 +8394,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 74.6252 137.16 0)
+			(at 72.6948 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

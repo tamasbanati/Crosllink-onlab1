@@ -495,6 +495,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -3691,15 +3846,15 @@
 		)
 		(uuid "41ef6f4d-99cf-4c3b-b629-68d5d8947360")
 	)
-	(text "10k pulldown"
+	(text "TODO: alternatíva, SO 8"
 		(exclude_from_sim no)
-		(at 70.104 130.302 0)
+		(at 237.236 56.896 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "4e6c8d59-6358-46ee-af01-991542cecd9c")
+		(uuid "5c27c2f5-24ef-40f8-850e-e5e469b913aa")
 	)
 	(text "https://www.latticesemi.com/view_document?document_id=52782"
 		(exclude_from_sim no)
@@ -3841,16 +3996,6 @@
 		)
 		(uuid "bc6496b7-12d5-4dc7-8cf3-f52571bd2b27")
 	)
-	(text "1.5k pullup MDIO, hoz"
-		(exclude_from_sim no)
-		(at 50.8 130.048 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c646fe7b-3c5e-48e0-842c-e2979133f006")
-	)
 	(text "BANK 0"
 		(exclude_from_sim no)
 		(at 99.06 118.618 90)
@@ -3900,16 +4045,6 @@
 			)
 		)
 		(uuid "ef803c77-f450-415c-85d2-91f1980e5b60")
-	)
-	(text "eth clk ide"
-		(exclude_from_sim no)
-		(at 174.752 104.394 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f38bac9e-4316-4910-9668-08ee74b46e0a")
 	)
 	(junction
 		(at 187.96 59.69)
@@ -4006,6 +4141,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d24fb1c6-7504-484b-8226-f927d0de17eb")
+	)
+	(junction
+		(at 218.44 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df5ad4eb-e8d2-4ca4-b2df-46efc4a69919")
 	)
 	(junction
 		(at 137.16 54.61)
@@ -4535,6 +4676,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 53.34) (xy 218.44 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59023df6-dbfd-4af3-893e-7b239a9f8ee7")
+	)
+	(wire
+		(pts
 			(xy 57.15 110.49) (xy 86.36 110.49)
 		)
 		(stroke
@@ -4682,6 +4833,16 @@
 			(type default)
 		)
 		(uuid "6d9ac2ac-c0f1-4dc1-97cf-14463d2c4709")
+	)
+	(wire
+		(pts
+			(xy 218.44 50.8) (xy 218.44 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e1f68c4-baa0-4047-ae32-969b3700d859")
 	)
 	(wire
 		(pts
@@ -5152,6 +5313,16 @@
 			(type default)
 		)
 		(uuid "c1ca4e7d-5369-4ac4-8e4f-17e4b1cabc93")
+	)
+	(wire
+		(pts
+			(xy 218.44 53.34) (xy 218.44 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c373770a-629d-48cc-991a-acefbdc306a2")
 	)
 	(wire
 		(pts
@@ -7287,7 +7458,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 49.784 132.08 0)
+			(at 52.832 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7450,6 +7621,163 @@
 			(project "CrossLinkNxMipi"
 				(path "/46caf482-0a1b-4450-9187-1eda40630f22/12feeffa-3299-4317-b7fd-24b000bc31bd"
 					(reference "#PWR0144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 212.09 53.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "201ed9b0-ad99-44db-8044-96d0050a9c2f")
+		(property "Reference" "C68"
+			(at 212.09 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 212.09 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 215.9 52.3748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 212.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "C14663"
+			(at 212.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Name" ""
+			(at 212.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reference_1" ""
+			(at 212.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" ""
+			(at 212.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 212.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 212.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IMAX" ""
+			(at 212.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "11bb9d33-4d6e-43b2-819c-c33e605131a3")
+		)
+		(pin "1"
+			(uuid "6c38da33-8a08-4e92-bb6e-261dde21d2fb")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/12feeffa-3299-4317-b7fd-24b000bc31bd"
+					(reference "C68")
 					(unit 1)
 				)
 			)
@@ -8072,6 +8400,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 208.28 53.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "370774b3-23ec-438c-bc5c-fffd583a45aa")
+		(property "Reference" "#PWR0152"
+			(at 201.93 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 206.502 56.642 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a386c799-5889-4708-8215-d6723e424041")
+		)
+		(instances
+			(project "CrossLinkNxMipi"
+				(path "/46caf482-0a1b-4450-9187-1eda40630f22/12feeffa-3299-4317-b7fd-24b000bc31bd"
+					(reference "#PWR0152")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 132.08 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -8518,7 +8923,7 @@
 				)
 			)
 		)
-		(property "Value" "+1V8"
+		(property "Value" "+3V3"
 			(at 43.18 163.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10018,7 +10423,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V0")
-		(at 218.44 55.88 0)
+		(at 218.44 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10028,7 +10433,7 @@
 		(dnp no)
 		(uuid "b222519e-ef24-477b-8496-5755c00a18f2")
 		(property "Reference" "#PWR0140"
-			(at 218.44 59.69 0)
+			(at 218.44 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10039,7 +10444,7 @@
 			)
 		)
 		(property "Value" "VCCIO0"
-			(at 222.25 52.832 0)
+			(at 222.25 47.752 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10049,7 +10454,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 55.88 0)
+			(at 218.44 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10060,7 +10465,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 55.88 0)
+			(at 218.44 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10071,7 +10476,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 55.88 0)
+			(at 218.44 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
